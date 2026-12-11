@@ -1,0 +1,8 @@
+LOCAL: qwen3.5:9b
+GOAL:
+DONE:
+NOW:
+NEXT:
+FILES:
+CHECK:
+LAST:

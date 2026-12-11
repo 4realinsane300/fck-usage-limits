@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "deny": [
+      "Bash(git commit *)", "Bash(git push *)", "Bash(git config *)", "Bash(git remote *)",
+      "Bash(git reset *)", "Bash(git checkout *)", "Bash(git switch *)", "Bash(git restore *)",
+      "Bash(git rebase *)", "Bash(git merge *)", "Bash(git clean *)", "Bash(git stash *)",
+      "Bash(git tag *)", "Bash(git branch *)", "Bash(git -c *)", "Bash(git -C *)",
+      "Bash(rm -rf *)", "Bash(rm -r *)", "Bash(sudo *)", "Bash(curl * | sh*)", "Bash(curl * | bash*)",
+      "PowerShell(git commit *)", "PowerShell(git push *)", "PowerShell(git config *)", "PowerShell(git remote *)",
+      "PowerShell(git reset *)", "PowerShell(git checkout *)", "PowerShell(git switch *)", "PowerShell(git restore *)",
+      "PowerShell(git rebase *)", "PowerShell(git merge *)", "PowerShell(git clean *)", "PowerShell(git stash *)",
+      "PowerShell(git tag *)", "PowerShell(git branch *)", "PowerShell(git -c *)", "PowerShell(git -C *)",
+      "PowerShell(Remove-Item *)", "PowerShell(rm *)", "PowerShell(del *)"
+    ]
+  }
+}
